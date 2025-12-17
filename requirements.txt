@@ -1,2 +1,4 @@
 streamlit-nightly
 notion-client==1.0.0
+crewai>=0.86.0
+langchain-openai>=0.3.0
